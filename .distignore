@@ -1,0 +1,20 @@
+# Not shipped in the PixKeel release zip (developer files).
+# /docs is shipped on purpose: readme.txt points extension authors to docs/HOOKS.md.
+/.git
+/.gitignore
+/.gitattributes
+/.editorconfig
+/.distignore
+/.claude
+/CLAUDE.md
+/CLAUDE.local.md
+/README.md
+/build
+/dist
+*.zip
+*.log
+.env*
+.idea
+.vscode
+.DS_Store
+Thumbs.db

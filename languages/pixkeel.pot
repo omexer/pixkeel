@@ -1,0 +1,211 @@
+# Copyright (C) 2026 PixKeel
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PixKeel 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: pixkeel\n"
+
+#: includes/class-pixkeel-settings.php:46 includes/integrations/class-pixkeel-meta.php:30
+msgid "Meta Pixel"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:51
+msgid "Enable the Meta Pixel"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:56
+msgid "Pixel ID"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:59
+msgid "Numbers only. Found in Meta Events Manager → Data sources."
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:64
+msgid "Add the <noscript> PageView fallback"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:65
+msgid "For visitors without JavaScript. Not added while consent is required."
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:70
+msgid "Domain verification code"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:72
+msgid "Optional. The content of the facebook-domain-verification meta tag."
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:78 includes/integrations/class-pixkeel-ga4.php:30
+msgid "Google Analytics 4"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:83
+msgid "Enable Google Analytics 4"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:88
+msgid "Measurement ID"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:97 includes/integrations/class-pixkeel-google-ads.php:30
+msgid "Google Ads"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:102
+msgid "Enable the Google Ads tag"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:107
+msgid "Conversion ID"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:115
+msgid "Purchase conversion label"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:117
+msgid "The part after the slash in send_to (AW-123456789/AbC-dEfGhIj). Sent with WooCommerce purchases."
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:123
+msgid "Privacy and behaviour"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:128
+msgid "Do not track logged-in administrators"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:133
+msgid "Consent"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:135
+msgid "Use the WP Consent API when a consent plugin provides it"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:136
+msgid "Always wait for consent (WP Consent API)"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:137
+msgid "Do not wait for consent"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:139
+msgid "Meta and Google Ads need \"marketing\" consent, Google Analytics needs \"statistics\" consent."
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:144
+msgid "Log events to the browser console"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:145
+msgid "Only for logged-in users who can manage options."
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:151
+msgid "WooCommerce events"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:156
+msgid "ViewContent / view_item on product pages"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:161
+msgid "AddToCart / add_to_cart on add-to-cart buttons"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:166
+msgid "InitiateCheckout / begin_checkout on the checkout page"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:171
+msgid "Purchase / purchase on the order-received page"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:176
+msgid "Product identifier"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:178
+msgid "Product ID"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:179
+msgid "SKU (falls back to the ID)"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:185
+msgid "Purchase value"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:187
+msgid "Order total (with tax and shipping)"
+msgstr ""
+
+#: includes/class-pixkeel-settings.php:188
+msgid "Order total without tax and shipping"
+msgstr ""
+
+#. translators: 1: field label, 2: rejected value
+#: includes/class-pixkeel-settings.php:413
+msgid "%1$s: \"%2$s\" is not valid and was not saved."
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:50 includes/admin/class-pixkeel-admin.php:51 includes/admin/class-pixkeel-admin.php:177
+msgid "PixKeel"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:67
+msgid "Pixels"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:70
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:140
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:144 includes/admin/class-pixkeel-admin.php:179
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:170
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:185
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:228
+msgid "Integration"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:228
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:236
+msgid "Active"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:238
+msgid "Switched off"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:240
+msgid "Not set up: no ID yet"
+msgstr ""
+
+#: includes/admin/class-pixkeel-admin.php:319
+msgid "On"
+msgstr ""
+

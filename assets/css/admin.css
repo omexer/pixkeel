@@ -1,0 +1,556 @@
+/*
+ * PixKeel admin theme. Shared by PixKeel and PixKeel Pro: everything is scoped
+ * to .pixkeel-ui, except the page background (this file only loads on our
+ * screens).
+ */
+@font-face {
+	font-family: "PixKeel Inter";
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url("../fonts/inter-variable.woff2") format("woff2");
+}
+
+body {
+	background: #f3f5fa;
+}
+
+.pixkeel-ui {
+	--pk-bg: #f3f5fa;
+	--pk-surface: #fff;
+	--pk-subtle: #f9fafb;
+	--pk-active: #f0f0f1;
+	--pk-border: #eaecf0;
+	--pk-control: #d6dae1;
+	--pk-control-hover: #98a2b3;
+	--pk-heading: #2f3448;
+	--pk-text: #565865;
+	--pk-primary: #253241;
+	--pk-primary-hover: #3b4a5c;
+	--pk-link: #017ef3;
+	--pk-danger: #c72f08;
+	--pk-radius: 8px;
+	--pk-font: "PixKeel Inter", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+	color: var(--pk-text);
+	font-family: var(--pk-font);
+	font-size: 13px;
+	line-height: 20px;
+	letter-spacing: 0.02em;
+}
+
+/* Letter spacing breaks joined scripts such as Arabic. */
+.rtl .pixkeel-ui {
+	letter-spacing: normal;
+}
+
+.wrap.pixkeel-ui {
+	margin: 0;
+	margin-inline-start: -20px;
+}
+
+.pixkeel-ui *,
+.pixkeel-ui *::before,
+.pixkeel-ui *::after {
+	box-sizing: border-box;
+}
+
+/* Header bar */
+.pixkeel-ui .pixkeel-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px 24px;
+	min-height: 64px;
+	padding: 14px 30px;
+	background: var(--pk-surface);
+	box-shadow: 0 0 20px rgba(28, 39, 50, 0.08);
+}
+
+.pixkeel-ui .pixkeel-title {
+	margin: 0;
+	padding: 0;
+	color: var(--pk-heading);
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 28px;
+}
+
+.pixkeel-ui .nav-tab {
+	float: none;
+	margin: 0;
+	border: 0;
+	border-radius: var(--pk-radius);
+	background: transparent;
+	color: var(--pk-heading);
+	font-weight: 500;
+	white-space: nowrap;
+}
+
+.pixkeel-ui .nav-tab:hover,
+.pixkeel-ui .nav-tab-active,
+.pixkeel-ui .nav-tab-active:hover {
+	background: var(--pk-active);
+	color: var(--pk-primary);
+}
+
+.pixkeel-ui .nav-tab:focus-visible {
+	box-shadow: 0 0 0 2px var(--pk-primary);
+	outline: 0;
+}
+
+.pixkeel-ui .pixkeel-body {
+	max-width: 1260px;
+	padding: 20px 30px 30px;
+}
+
+/* Text */
+.pixkeel-ui h2,
+.pixkeel-ui h3 {
+	color: var(--pk-heading);
+	font-weight: 500;
+}
+
+.pixkeel-ui h2 {
+	margin: 0 0 8px;
+	font-size: 16px;
+	line-height: 24px;
+}
+
+.pixkeel-ui h3 {
+	margin: 20px 0 8px;
+	font-size: 15px;
+	line-height: 20px;
+}
+
+.pixkeel-ui p {
+	margin: 0 0 12px;
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.pixkeel-ui p.description {
+	margin: 6px 0 0;
+	color: var(--pk-text);
+	font-size: 12px;
+	line-height: 16px;
+}
+
+.pixkeel-ui h2 + p.description {
+	margin: 0 0 8px;
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.pixkeel-ui a:not(.button):not(.nav-tab) {
+	color: var(--pk-link);
+}
+
+.pixkeel-ui strong {
+	color: var(--pk-heading);
+	font-weight: 500;
+}
+
+.pixkeel-ui code {
+	padding: 2px 6px;
+	border-radius: 4px;
+	background: var(--pk-border);
+	color: var(--pk-heading);
+	font-size: 12px;
+	letter-spacing: normal;
+}
+
+/* Cards */
+.pixkeel-ui .pixkeel-card {
+	margin: 0 0 20px;
+	padding: 20px;
+	border-radius: var(--pk-radius);
+	background: var(--pk-surface);
+}
+
+.pixkeel-ui .pixkeel-card > :last-child {
+	margin-bottom: 0;
+}
+
+.pixkeel-ui .pixkeel-card-flush {
+	padding: 0;
+	overflow: hidden;
+}
+
+/* Settings rows */
+.pixkeel-ui .form-table {
+	margin: 0;
+}
+
+.pixkeel-ui .form-table th,
+.pixkeel-ui .form-table td {
+	padding: 16px 0;
+	border-bottom: 1px solid var(--pk-border);
+	vertical-align: middle;
+}
+
+.pixkeel-ui .form-table tr:last-child > th,
+.pixkeel-ui .form-table tr:last-child > td {
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.pixkeel-ui .form-table th {
+	width: 280px;
+	padding-inline-end: 20px;
+	color: var(--pk-heading);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+}
+
+.pixkeel-ui .form-table td {
+	font-size: 14px;
+	line-height: 20px;
+}
+
+/* Controls */
+.pixkeel-ui input:not([type]),
+.pixkeel-ui input[type="text"],
+.pixkeel-ui input[type="password"],
+.pixkeel-ui input[type="number"],
+.pixkeel-ui input[type="date"],
+.pixkeel-ui input[type="search"],
+.pixkeel-ui input[type="url"],
+.pixkeel-ui input[type="email"],
+.pixkeel-ui select,
+.pixkeel-ui textarea {
+	max-width: 100%;
+	min-height: 36px;
+	margin: 0;
+	padding: 7px 12px;
+	border: 1px solid var(--pk-control);
+	border-radius: var(--pk-radius);
+	background-color: var(--pk-surface);
+	box-shadow: none;
+	color: var(--pk-heading);
+	font-family: inherit;
+	font-size: 14px;
+	line-height: 20px;
+	letter-spacing: inherit;
+}
+
+.pixkeel-ui select {
+	padding-inline-end: 32px;
+}
+
+.pixkeel-ui select[multiple] {
+	padding: 6px;
+}
+
+.pixkeel-ui select[multiple] option {
+	padding: 4px 8px;
+	border-radius: 4px;
+}
+
+.pixkeel-ui .regular-text {
+	width: 484px;
+}
+
+.pixkeel-ui .small-text {
+	width: 110px;
+}
+
+.pixkeel-ui .large-text {
+	width: 100%;
+}
+
+.pixkeel-ui textarea.code {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+	letter-spacing: normal;
+}
+
+.pixkeel-ui ::placeholder {
+	color: #7b8191;
+	opacity: 1;
+}
+
+.pixkeel-ui input:not([type="checkbox"]):not([type="radio"]):hover,
+.pixkeel-ui select:hover,
+.pixkeel-ui textarea:hover {
+	border-color: var(--pk-control-hover);
+	color: var(--pk-heading);
+}
+
+.pixkeel-ui input:not([type="checkbox"]):not([type="radio"]):focus,
+.pixkeel-ui select:focus,
+.pixkeel-ui textarea:focus {
+	border-color: var(--pk-primary);
+	box-shadow: 0 0 0 1px var(--pk-primary);
+	color: var(--pk-heading);
+	outline: 0;
+}
+
+.pixkeel-ui input[type="checkbox"] {
+	border-color: var(--pk-control-hover);
+	border-radius: 4px;
+	box-shadow: none;
+}
+
+.pixkeel-ui input[type="checkbox"]:checked {
+	border-color: var(--pk-primary);
+	background: var(--pk-primary);
+}
+
+.pixkeel-ui input[type="checkbox"]:checked::before {
+	filter: brightness(0) invert(1);
+}
+
+.pixkeel-ui input[type="checkbox"]:focus {
+	border-color: var(--pk-primary);
+	box-shadow: 0 0 0 2px var(--pk-surface), 0 0 0 4px var(--pk-primary);
+	outline: 0;
+}
+
+/* On/off settings are shown as switches. */
+.pixkeel-ui .pixkeel-form input[type="checkbox"] {
+	position: relative;
+	width: 30px;
+	min-width: 30px;
+	height: 16px;
+	margin: 0;
+	margin-inline-end: 8px;
+	border: 0;
+	border-radius: 8px;
+	background: var(--pk-control);
+	transition: background-color 0.15s;
+	vertical-align: middle;
+}
+
+.pixkeel-ui .pixkeel-form input[type="checkbox"]::before,
+.pixkeel-ui .pixkeel-form input[type="checkbox"]:checked::before {
+	content: "";
+	position: absolute;
+	top: 2px;
+	float: none;
+	width: 12px;
+	height: 12px;
+	margin: 0;
+	border-radius: 50%;
+	background: #fff;
+	filter: none;
+	inset-inline-start: 2px;
+	transition: inset-inline-start 0.15s;
+}
+
+.pixkeel-ui .pixkeel-form input[type="checkbox"]:checked {
+	background: var(--pk-primary);
+}
+
+.pixkeel-ui .pixkeel-form input[type="checkbox"]:checked::before {
+	inset-inline-start: 16px;
+}
+
+/* Buttons */
+.pixkeel-ui .button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 36px;
+	margin: 0;
+	padding: 7px 16px;
+	border: 1px solid var(--pk-control);
+	border-radius: var(--pk-radius);
+	background: var(--pk-surface);
+	box-shadow: none;
+	color: var(--pk-heading);
+	font-family: inherit;
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+	letter-spacing: normal;
+	text-shadow: none;
+	vertical-align: middle;
+}
+
+.pixkeel-ui .button:hover,
+.pixkeel-ui .button:active {
+	border-color: var(--pk-control);
+	background: #f5f6f7;
+	color: var(--pk-heading);
+}
+
+.pixkeel-ui .button.button-primary {
+	border-color: var(--pk-primary);
+	background: var(--pk-primary);
+	color: #fff;
+}
+
+.pixkeel-ui .button.button-primary:hover,
+.pixkeel-ui .button.button-primary:active {
+	border-color: var(--pk-primary-hover);
+	background: var(--pk-primary-hover);
+	color: #fff;
+}
+
+.pixkeel-ui .button:focus-visible,
+.pixkeel-ui .button.button-primary:focus-visible {
+	box-shadow: 0 0 0 2px var(--pk-surface), 0 0 0 4px var(--pk-primary);
+	outline: 0;
+}
+
+.pixkeel-ui .button:disabled,
+.pixkeel-ui .button.button-primary:disabled {
+	opacity: 0.55;
+}
+
+.pixkeel-ui .button-link {
+	color: var(--pk-link);
+	font-family: inherit;
+	font-size: 13px;
+	font-weight: 500;
+	letter-spacing: inherit;
+}
+
+.pixkeel-ui p.submit {
+	margin: 0;
+	padding: 0;
+}
+
+/* Tables */
+.pixkeel-ui .widefat {
+	border: 0;
+	border-radius: 0;
+	background: var(--pk-surface);
+	box-shadow: none;
+	color: var(--pk-text);
+}
+
+.pixkeel-ui .widefat th,
+.pixkeel-ui .widefat td {
+	padding: 12px 20px;
+	border: 0;
+	border-bottom: 1px solid var(--pk-border);
+	color: inherit;
+	font-size: 14px;
+	line-height: 20px;
+	vertical-align: middle;
+}
+
+.pixkeel-ui .widefat thead th {
+	padding-block: 9px;
+	background: var(--pk-subtle);
+	color: var(--pk-heading);
+	font-weight: 500;
+}
+
+.pixkeel-ui .widefat thead th a:not(.button):not(.nav-tab) {
+	color: inherit;
+	text-decoration: none;
+}
+
+.pixkeel-ui .widefat tbody tr:last-child td {
+	border-bottom: 0;
+}
+
+.pixkeel-ui .widefat.striped > tbody > tr {
+	background: transparent;
+}
+
+.pixkeel-ui .widefat.striped > tbody > tr:hover {
+	background: var(--pk-subtle);
+}
+
+/* Badges */
+.pixkeel-ui .pixkeel-badge {
+	display: inline-block;
+	width: fit-content;
+	padding: 4px 8px;
+	border-radius: 6px;
+	background: var(--pk-border);
+	color: var(--pk-heading);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 13px;
+}
+
+.pixkeel-ui .pixkeel-badge-ok {
+	background: #d1eae4;
+	color: #116a53;
+}
+
+.pixkeel-ui .pixkeel-badge-warn {
+	background: #fde8cd;
+	color: #ac6305;
+}
+
+/* Notices */
+.pixkeel-ui .notice {
+	margin: 0 0 20px;
+	padding: 8px 14px;
+	border: 1px solid var(--pk-border);
+	border-radius: var(--pk-radius);
+	background: var(--pk-surface);
+	box-shadow: none;
+	color: var(--pk-heading);
+}
+
+.pixkeel-ui .notice.is-dismissible {
+	padding-inline-end: 42px;
+}
+
+.pixkeel-ui .notice p {
+	margin: 0;
+	padding: 0;
+}
+
+.pixkeel-ui .notice-success {
+	border-color: #b9dfd5;
+	background: #e8f5f1;
+	color: #116a53;
+}
+
+.pixkeel-ui .notice-warning {
+	border-color: #fde8cd;
+	background: #fef4e6;
+}
+
+.pixkeel-ui .notice-error {
+	border-color: #f8d6ce;
+	background: #fdf5f3;
+	color: var(--pk-danger);
+}
+
+.pixkeel-ui .notice p strong {
+	color: inherit;
+}
+
+@media (max-width: 782px) {
+	.wrap.pixkeel-ui {
+		margin-inline-start: -10px;
+	}
+
+	.pixkeel-ui .pixkeel-header {
+		padding: 12px 16px;
+	}
+
+	.pixkeel-ui .pixkeel-body {
+		padding: 16px;
+	}
+
+	.pixkeel-ui .form-table th {
+		width: auto;
+		padding: 16px 0 6px;
+		border-bottom: 0;
+	}
+
+	.pixkeel-ui .form-table td,
+	.pixkeel-ui .form-table tr:last-child > td {
+		padding: 0 0 16px;
+	}
+
+	.pixkeel-ui .form-table tr:last-child > td {
+		padding-bottom: 0;
+	}
+
+	.pixkeel-ui .regular-text {
+		width: 100%;
+	}
+}

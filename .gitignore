@@ -1,0 +1,27 @@
+# Release builds
+/build/
+/dist/
+*.zip
+
+# Dependencies (none today; never commit them)
+/vendor/
+/node_modules/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Logs and caches
+*.log
+*.cache
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
